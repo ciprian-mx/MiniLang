@@ -1,0 +1,21 @@
+cabal-version:      3.0
+name:               MiniLang
+version:            0.1.0.0
+synopsis:           Interpreter, type checker, optimizer, and parser combinators in Haskell
+license:            MIT
+license-file:       LICENSE
+build-type:         Simple
+
+library
+    exposed-modules:  MiniLang.AST
+    hs-source-dirs:   src
+    build-depends:    base >= 4.14 && < 5
+    default-language: Haskell2010
+
+executable minilang
+    main-is:          Main.hs
+    hs-source-dirs:   app
+    build-depends:
+        base >= 4.14 && < 5,
+        MiniLang
+    default-language: Haskell2010
